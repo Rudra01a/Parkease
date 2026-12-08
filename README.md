@@ -111,7 +111,7 @@ ParkingAllocation/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/smriti-makane/ParkingAllocation.git
+git clone [https://github.com/Rudra01a/Parkease.git]
 ```
 
 ---
