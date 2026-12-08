@@ -229,12 +229,12 @@ This project helped in understanding:
 
 # 👩‍💻 Author
 
-## Smriti Singh
+## Rudra Pratap Singh
 
-Computer Science Student | AI & ML , Backend Development Enthusiast
+Computer Science Student | AI & ML 
 
 GitHub:
-https://github.com/smriti-makane
+https://github.com/Rudra01a
 
 ---
 
